@@ -1,16 +1,20 @@
-# THE LAST HARVEREST
+# THE LAST HARVEST
 
-Repositório do jogo **The Last Harvest**, um horror rural em primeira pessoa feito em **Godot 4.8 + GDScript**, com foco em Android.
+Jogo de terror rural 3D feito em Godot 4.8 e GDScript. O objetivo é oferecer uma versão jogável no navegador, além de builds nativas.
 
-## Documentação
-- [Lista de assets e fontes oficiais](ASSETS/ASSET_LIST.md)
+## Comece por aqui
+1. Leia [AI_GUIDE.md](AI_GUIDE.md) antes de editar.
+2. Consulte DOCUMENTACAO/ROTEIRO.md antes de mudar narrativa.
+3. Registre toda alteração em HISTORICO/ALTERACOES.md.
+4. Preserve versões anteriores e use branches/commits para mudanças relevantes.
 
-## Direção do projeto
-Fazenda rural com casa e interiores acessíveis, celeiro, currais, milharal denso, caminhonete quebrada e uma criatura original. O jogo deve priorizar atmosfera, exploração, áudio e desempenho mobile.
+## Pastas
+- DOCUMENTACAO: roteiro e design do jogo.
+- VERSOES: versões aprovadas e snapshots.
+- HISTORICO: alterações, agentes e decisões.
+- PROJETO/jogo: projeto Godot.
+- ASSETS: recursos do jogo.
+- AGENTES: instruções por especialidade.
+- TESTES: validação e bugs.
 
-## Organização
-Os assets externos só devem ser adicionados depois de conferir a licença de cada pacote. Assets gratuitos para uso no jogo nem sempre permitem redistribuição dos arquivos originais. Consulte a lista de assets antes de copiar arquivos para este repositório.
-
-**Engine:** Godot 4.8  
-**Linguagem:** GDScript  
-**Plataforma-alvo:** Android  
+O roteiro completo ainda precisa ser consolidado no documento oficial. Não invente acontecimentos para preencher lacunas.
